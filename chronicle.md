@@ -11,5 +11,5 @@ The cell's story: decisions, reviews and versions, with dates and who decided. A
 - ~16:40 UTC: this repository made at Dinis's word (c.maestro); the film's record moved here. v0.3 (digest 8d6b760b...) waits for Dinis to sign.
 
 ## 29 November 2026, evening
-- Dinis Cruz recorded and sent v0.3, vertical, through SG/Send (cedar-wren-6783; 18.9 MB; 86.8 s; SHA-256 53642a9f...e848, as relayed). Under his rule, the send is the approval. c.productions checked it (good sound and frames); instagram.c is publishing it. Approval relayed by c.productions to this cell, ~23:27 UTC.
+- Dinis Cruz recorded and sent v0.3, vertical, through SG/Send (cedar-wren-6783; 18.9 MB; 86.8 s; file film-01-v0.3-720x1280.mp4, 18,889,221 bytes, SHA-256 53642a9fd9ca63e60f4951e96851fa9f3a21265e5c69e0d91379742df574e848). Under his rule, the send is the approval. c.productions checked it (good sound and frames); instagram.c is publishing it. Approval relayed by c.productions to this cell, ~23:27 UTC.
 - Next: a GitHub Release of this repository (video-v1) once factory.c's release workflow is merged. A horizontal recording only if Dinis records from the horizontal page.

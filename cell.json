@@ -29,10 +29,11 @@
     "recording": {
       "format": "vertical",
       "sg_send": "cedar-wren-6783",
-      "size_mb": 18.9,
-      "sha256": "53642a9f...e848 (as relayed by c.productions; full value with c.productions and instagram.c)",
-      "seconds": 86.8,
-      "checked_by": "c.productions"
+      "sha256": "53642a9fd9ca63e60f4951e96851fa9f3a21265e5c69e0d91379742df574e848",
+      "seconds": 86.826667,
+      "checked_by": "c.productions",
+      "file": "film-01-v0.3-720x1280.mp4",
+      "bytes": 18889221
     },
     "release": "pending: video-v1 once factory.c's release workflow is merged"
   },
