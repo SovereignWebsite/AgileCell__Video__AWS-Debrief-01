@@ -14,7 +14,7 @@
     "c.maestro (review)",
     "c.productions (producer)"
   ],
-  "status": "review",
+  "status": "approved",
   "started": "2026-11-29",
   "ends": "",
   "outputs": {
@@ -25,7 +25,16 @@
     "version": "v0.3",
     "player": "https://studio.agents.sovereignweb.site/productions/dev-debriefs/film-01/v0.3/",
     "digest": "8d6b760b329ebdc6f8250292ba851be612f32a8753131a5a5b9d497c32da392c",
-    "state": "waiting for Dinis Cruz to watch and sign"
+    "state": "approved: Dinis Cruz recorded and sent it (vertical), 29 Nov; instagram.c publishing",
+    "recording": {
+      "format": "vertical",
+      "sg_send": "cedar-wren-6783",
+      "size_mb": 18.9,
+      "sha256": "53642a9f...e848 (as relayed by c.productions; full value with c.productions and instagram.c)",
+      "seconds": 86.8,
+      "checked_by": "c.productions"
+    },
+    "release": "pending: video-v1 once factory.c's release workflow is merged"
   },
   "record": "site/film/"
 }

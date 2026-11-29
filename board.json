@@ -32,23 +32,28 @@
     },
     {
       "id": "B6",
-      "column": "doing",
-      "what": "Dinis watches and signs the exact version, then records it"
+      "column": "done",
+      "what": "Dinis watches, signs and records: done, v0.3 vertical, recorded and sent 29 Nov (the send is the approval)"
     },
     {
       "id": "B7",
-      "column": "todo",
-      "what": "Vertical cut for Instagram (safe area), when Dinis asks"
+      "column": "done",
+      "what": "Vertical cut: Dinis recorded v0.3 from the vertical page"
     },
     {
       "id": "B8",
-      "column": "todo",
-      "what": "Release the signed video as a GitHub Release (video-v1)"
+      "column": "doing",
+      "what": "Release the recorded video as GitHub Release video-v1, once factory.c's release workflow is merged"
     },
     {
       "id": "B9",
       "column": "todo",
       "what": "Next version only (v0.3 unchanged while it waits for Dinis): cover headline to 7 words or fewer, \"Real AWS or its twin. Same code.\" (creative-director, 29 Nov); vertical cover with the two boxes stacked inside the centre 4:5"
+    },
+    {
+      "id": "B10",
+      "column": "todo",
+      "what": "Horizontal recording (YouTube, LinkedIn): only if Dinis records from the horizontal page"
     }
   ]
 }

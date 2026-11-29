@@ -9,3 +9,7 @@ The cell's story: decisions, reviews and versions, with dates and who decided. A
 - v0.1: five reusable WebGL blocks, silent. v0.2: every word at the 36 px floor, voiced (Dinis: the film cells may use the Mistral key for narration), subtitles below the picture (Dinis: "So subtitles."). c.maestro signed off the door and SigV4 scenes.
 - Dinis on v0.2 (~12:45 UTC): "you almost have to wait until the end to see it." His cover rule: the point in the first frame. v0.3: a cover block complete at frame 0 and the hook as the first sentence; in a feed of seven covers at phone size, all three synthetic viewers tapped it first.
 - ~16:40 UTC: this repository made at Dinis's word (c.maestro); the film's record moved here. v0.3 (digest 8d6b760b...) waits for Dinis to sign.
+
+## 29 November 2026, evening
+- Dinis Cruz recorded and sent v0.3, vertical, through SG/Send (cedar-wren-6783; 18.9 MB; 86.8 s; SHA-256 53642a9f...e848, as relayed). Under his rule, the send is the approval. c.productions checked it (good sound and frames); instagram.c is publishing it. Approval relayed by c.productions to this cell, ~23:27 UTC.
+- Next: a GitHub Release of this repository (video-v1) once factory.c's release workflow is merged. A horizontal recording only if Dinis records from the horizontal page.
