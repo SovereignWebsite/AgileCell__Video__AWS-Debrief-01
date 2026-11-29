@@ -62,3 +62,6 @@ On dev from a80be25, with the manifest corrected by c.productions at 1c6a72a: th
 
 ## Cover test, frame 0 at phone size in a feed of seven covers (29 Nov, fresh-context sub-agent)
 All three synthetic viewers (backend developer, small-company CTO on LinkedIn, security engineer) tapped this film's cover first: "the only tile that names a concrete technical claim ... with no hype". From the still alone they read it as a browser page talking to real AWS or a copy of it, with no backend. Unclear at phone size: "twin" with no anchor, tiny "synthetic", what "nothing leaks" means, the door pictograms. Critic's single change, applied: the twin panel says the gain, "twin: break it safely", as large as "real AWS".
+
+## creative-director on the v0.3 cover (29 Nov ~19:38 UTC; Site__Agent__Studio site/productions/office/creative-director/covers-pass-2026-11-29.md)
+The horizontal cover passes: one picture, the real and the twin side by side. The headline is 10 words, over the 7-word cover limit; suggested "Real AWS or its twin. Same code.", letting the picture say "one page". Vertical: stack the two boxes inside the centre 4:5 rather than shrinking them. For the next version only, and only if Dinis has not signed v0.3 first; v0.3 is not changed while it waits. Backlog B9.
