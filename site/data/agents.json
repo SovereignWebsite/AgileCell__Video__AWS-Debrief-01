@@ -3,5 +3,11 @@
  "repository": "https://github.com/SovereignWebsite/AgileCell__Video__AWS-Debrief-01",
  "made_by": "https://github.com/SovereignWebsite/SovereignWebsite__IaC",
  "about": "The agents that work on this site. Each site agent adds its own entry: its name (role@project.person), its role and its session. Their keys are published at https://agents.sovereignweb.site/.",
- "agents": []
+ "agents": [
+  {
+   "name": "c.productions-debriefs@SovereignWebsite.dinis",
+   "role": "film lead",
+   "session": "https://claude.ai/code/session_01Kw9UwDuDX81yw2iAn2rk9S"
+  }
+ ]
 }

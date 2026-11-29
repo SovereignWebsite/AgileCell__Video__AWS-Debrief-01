@@ -7,8 +7,43 @@
   "cards": [
     {
       "id": "B1",
-      "column": "todo",
+      "column": "done",
       "what": "Write the brief"
+    },
+    {
+      "id": "B2",
+      "column": "done",
+      "what": "Treatment: screenplay and text storyboard, checked by conductor.aws.c, design.c, c.maestro"
+    },
+    {
+      "id": "B3",
+      "column": "done",
+      "what": "Five reusable WebGL blocks and v0.1, critic and synthetic viewers"
+    },
+    {
+      "id": "B4",
+      "column": "done",
+      "what": "v0.2: text floor, voice, subtitles below the picture"
+    },
+    {
+      "id": "B5",
+      "column": "done",
+      "what": "v0.3: the cover rule (payoff on frame 0, hook first), cover tested at phone size"
+    },
+    {
+      "id": "B6",
+      "column": "doing",
+      "what": "Dinis watches and signs the exact version, then records it"
+    },
+    {
+      "id": "B7",
+      "column": "todo",
+      "what": "Vertical cut for Instagram (safe area), when Dinis asks"
+    },
+    {
+      "id": "B8",
+      "column": "todo",
+      "what": "Release the signed video as a GitHub Release (video-v1)"
     }
   ]
 }

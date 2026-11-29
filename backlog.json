@@ -2,7 +2,42 @@
   "backlog": [
     {
       "id": "B1",
-      "what": "Write the brief: what the video says, for whom, and how long",
+      "what": "Write the brief",
+      "status": "done"
+    },
+    {
+      "id": "B2",
+      "what": "Treatment: screenplay and text storyboard, checked by conductor.aws.c, design.c, c.maestro",
+      "status": "done"
+    },
+    {
+      "id": "B3",
+      "what": "Five reusable WebGL blocks and v0.1, critic and synthetic viewers",
+      "status": "done"
+    },
+    {
+      "id": "B4",
+      "what": "v0.2: text floor, voice, subtitles below the picture",
+      "status": "done"
+    },
+    {
+      "id": "B5",
+      "what": "v0.3: the cover rule (payoff on frame 0, hook first), cover tested at phone size",
+      "status": "done"
+    },
+    {
+      "id": "B6",
+      "what": "Dinis watches and signs the exact version, then records it",
+      "status": "doing"
+    },
+    {
+      "id": "B7",
+      "what": "Vertical cut for Instagram (safe area), when Dinis asks",
+      "status": "todo"
+    },
+    {
+      "id": "B8",
+      "what": "Release the signed video as a GitHub Release (video-v1)",
       "status": "todo"
     }
   ]

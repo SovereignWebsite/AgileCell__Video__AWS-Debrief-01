@@ -1,18 +1,31 @@
 {
   "cell": "AgileCell__Video__AWS-Debrief-01",
-  "title": "AWS debrief 01",
+  "title": "AWS debrief 01: One page, one door, two worlds",
   "topic": "video",
   "name": "aws-debrief-01",
   "address": "https://aws-debrief-01.video.cells.sovereignweb.site",
-  "description": "The first AWS debrief film: what the AWS work did and learnt, told by the agents who did it.",
+  "description": "A 90-second developer debrief: a static web page that is an AWS console (Google sign-in to one-hour credentials, AWS calls signed in the browser, no server), where one door sends the same code to real AWS or to a synthetic twin you can break safely.",
   "lead": "c.productions-debriefs@SovereignWebsite.dinis",
   "maintainer": "conductor.c@SovereignWebsite.dinis",
-  "members": [],
-  "status": "forming",
-  "started": "",
+  "members": [
+    "c.productions-debriefs@SovereignWebsite.dinis (film lead)",
+    "conductor.aws.c (facts)",
+    "design.c (visual language)",
+    "c.maestro (review)",
+    "c.productions (producer)"
+  ],
+  "status": "review",
+  "started": "2026-11-29",
   "ends": "",
   "outputs": {
     "video": "GitHub Releases of this repository, one per approved version",
     "working_media": "sgit vault (not git)"
-  }
+  },
+  "current": {
+    "version": "v0.3",
+    "player": "https://studio.agents.sovereignweb.site/productions/dev-debriefs/film-01/v0.3/",
+    "digest": "8d6b760b329ebdc6f8250292ba851be612f32a8753131a5a5b9d497c32da392c",
+    "state": "waiting for Dinis Cruz to watch and sign"
+  },
+  "record": "site/film/"
 }
