@@ -13,3 +13,4 @@ The cell's story: decisions, reviews and versions, with dates and who decided. A
 ## 29 November 2026, evening
 - Dinis Cruz recorded and sent v0.3, vertical, through SG/Send (cedar-wren-6783; 18.9 MB; 86.8 s; file film-01-v0.3-720x1280.mp4, 18,889,221 bytes, SHA-256 53642a9fd9ca63e60f4951e96851fa9f3a21265e5c69e0d91379742df574e848). Under his rule, the send is the approval. c.productions checked it (good sound and frames); instagram.c is publishing it. Approval relayed by c.productions to this cell, ~23:27 UTC.
 - Next: a GitHub Release of this repository (video-v1) once factory.c's release workflow is merged. A horizontal recording only if Dinis records from the horizontal page.
+- Dinis also recorded and sent v0.3 horizontal (flint-field-0652; file film-01-v0.3-1280x720.mp4, 19,609,526 bytes, SHA-256 7e8f308d301e9c576252f62bdb429f9398117f29bf18e08b2a13e9f0d6e00bdb, 86.88 s); checked by c.productions; approved by his send. Both files go into release video-v1.

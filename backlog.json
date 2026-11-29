@@ -37,7 +37,7 @@
     },
     {
       "id": "B8",
-      "what": "Release the recorded video as GitHub Release video-v1, once factory.c's release workflow is merged",
+      "what": "Release both recordings (vertical and horizontal) as GitHub Release video-v1, once factory.c's release workflow is merged",
       "status": "doing"
     },
     {
@@ -47,8 +47,8 @@
     },
     {
       "id": "B10",
-      "what": "Horizontal recording (YouTube, LinkedIn): only if Dinis records from the horizontal page",
-      "status": "todo"
+      "what": "Horizontal recording: Dinis recorded and sent it, 29 Nov (flint-field-0652)",
+      "status": "done"
     }
   ]
 }
